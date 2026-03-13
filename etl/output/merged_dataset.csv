@@ -1,0 +1,38 @@
+employee_id,full_name,gender,age_band,education_level,marital_status,employment_type,location,date_of_joining,tenure_years,department_name,business_unit,role_name,salary,salary_band,hike_percentage,compa_ratio,performance_rating,job_satisfaction,work_life_balance,manager_relationship,career_growth_score,overall_engagement_score,overtime_flag,burnout_risk_flag,attrition_flag,resignation_type,attrition_reason,early_attrition_flag,rehire_eligible,is_high_earner,tenure_bucket,flight_risk_score
+EMP0001,Ritu Das,Male,30-35,PhD,Single,Full-Time,Delhi,2022-11-30,2.87,Unknown,Unknown,Unknown,1563327.0,12-16L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,1,Retirement,Performance Issues,0,1,1,2-5yr,0.32
+EMP0002,Kritika Jain,Female,35-40,PhD,Single,Full-Time,Ahmedabad,2021-06-12,4.7,Marketing,Business,Unknown,941013.0,8-12L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,2-5yr,0.32
+EMP0003,Suresh Sinha,Male,35-40,Diploma,Married,Full-Time,Chennai,2025-02-06,1.05,Marketing,Business,Unknown,1056455.0,8-12L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,1-2yr,0.32
+EMP0004,Simran Das,Female,25-30,Diploma,Single,Full-Time,Ahmedabad,2021-09-01,4.48,Operations,Corporate,Unknown,1478387.0,12-16L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,1,2-5yr,0.32
+EMP0005,Tanvi Kumar,Female,35-40,PhD,Single,Full-Time,Kolkata,2020-01-16,6.11,Operations,Corporate,Unknown,905454.0,8-12L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,5-10yr,0.32
+EMP0006,Priya Nair,Female,30-35,Bachelor's,Married,Full-Time,Hyderabad,2023-07-24,2.59,Engineering,Technology,Unknown,1181704.0,8-12L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,2-5yr,0.32
+EMP0007,Ashok Verma,Female,30-35,Master's,Single,Full-Time,Chennai,2025-07-06,-1.19,Unknown,Unknown,Unknown,685943.0,4-8L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,1,Voluntary,Compensation,0,1,0,nan,0.32
+EMP0008,Manish Bansal,Male,30-35,PhD,Married,Full-Time,Hyderabad,2022-06-07,1.64,Unknown,Unknown,Unknown,1562744.0,12-16L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,1,Retirement,Compensation,0,1,1,1-2yr,0.32
+EMP0009,Gaurav Agarwal,Female,25-30,PhD,Married,Full-Time,Kolkata,2020-04-01,5.9,Operations,Corporate,Unknown,1255341.0,12-16L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,5-10yr,0.32
+EMP0010,Maya Desai,Female,30-35,Diploma,Single,Full-Time,Delhi,2020-09-10,5.33,Unknown,Unknown,Unknown,457560.0,4-8L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,1,Voluntary,Performance Issues,0,0,0,5-10yr,0.32
+EMP0011,Arjun Sharma,Female,25-30,Bachelor's,Married,Full-Time,Chennai,2022-06-14,3.7,Sales,Business,Unknown,850190.0,8-12L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,2-5yr,0.32
+EMP0012,Amit Nair,Male,35-40,Bachelor's,Married,Full-Time,Mumbai,2021-03-16,4.94,Engineering,Technology,Unknown,1522474.0,12-16L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,1,2-5yr,0.32
+EMP0013,Gaurav Patel,Male,30-35,PhD,Single,Full-Time,Bangalore,2024-03-14,1.43,Unknown,Unknown,Unknown,1285672.0,12-16L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,1,Voluntary,Higher Education,0,1,0,1-2yr,0.32
+EMP0014,Naveen Pandey,Male,35-40,PhD,Single,Full-Time,Hyderabad,2020-01-02,6.15,Engineering,Technology,Unknown,635603.0,4-8L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,5-10yr,0.32
+EMP0015,Nikhil Saxena,Female,35-40,Diploma,Married,Full-Time,Bangalore,2021-06-03,4.73,Marketing,Business,Unknown,1849940.0,16L+,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,1,2-5yr,0.32
+EMP0016,Nikhil Malhotra,Male,30-35,Diploma,Married,Full-Time,Pune,2022-09-26,1.82,Unknown,Unknown,Unknown,1270271.0,12-16L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,1,Involuntary,Health Reasons,0,0,0,1-2yr,0.32
+EMP0017,Rajesh Kumar,Male,35-40,Master's,Single,Full-Time,Ahmedabad,2020-10-06,5.39,Marketing,Business,Unknown,1448401.0,12-16L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,5-10yr,0.32
+EMP0018,Rahul Ahluwalia,Female,35-40,PhD,Married,Full-Time,Ahmedabad,2024-06-23,1.67,Marketing,Business,Unknown,734164.0,4-8L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,1-2yr,0.32
+EMP0019,Kritika Pillai,Male,35-40,Bachelor's,Married,Full-Time,Delhi,2024-11-03,-0.05,Unknown,Unknown,Unknown,1067286.0,8-12L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,1,End of Contract,Better Opportunity,0,1,0,< 1yr,0.32
+EMP0020,Anita Sinha,Male,30-35,Master's,Married,Full-Time,Chennai,2024-07-31,0.93,Unknown,Unknown,Unknown,929665.0,8-12L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,1,End of Contract,Better Opportunity,0,1,0,< 1yr,0.32
+EMP0021,Sachin Mehta,Male,40-50,Diploma,Single,Full-Time,Pune,2025-12-10,0.21,Operations,Corporate,Unknown,1051619.0,8-12L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,< 1yr,0.32
+EMP0022,Neha Mehta,Male,35-40,PhD,Married,Full-Time,Hyderabad,2020-05-04,5.81,Product,Technology,Unknown,1417651.0,12-16L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,5-10yr,0.32
+EMP0023,Naveen Jain,Female,40-50,Bachelor's,Married,Full-Time,Hyderabad,2023-06-12,2.7,Operations,Corporate,Unknown,583192.0,4-8L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,2-5yr,0.32
+EMP0024,Rahul Sinha,Female,35-40,Diploma,Married,Full-Time,Bangalore,2021-12-06,4.22,Product,Technology,Unknown,819927.0,8-12L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,2-5yr,0.32
+EMP0025,Aditya Gandhi,Male,30-35,PhD,Single,Full-Time,Kolkata,2021-08-11,4.54,Sales,Business,Unknown,1712505.0,16L+,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,1,2-5yr,0.32
+EMP0026,Anjali Sinha,Male,35-40,Master's,Single,Full-Time,Kolkata,2022-04-09,3.88,Sales,Business,Unknown,1985607.0,16L+,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,1,2-5yr,0.32
+EMP0027,Neha Chopra,Male,35-40,Master's,Married,Full-Time,Kolkata,2020-06-12,5.7,Engineering,Technology,Unknown,1611386.0,16L+,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,1,5-10yr,0.32
+EMP0028,Vikram Jain,Female,30-35,PhD,Single,Full-Time,Ahmedabad,2022-05-04,3.81,Marketing,Business,Unknown,308324.0,<4L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,2-5yr,0.32
+EMP0029,Anjali Jain,Male,35-40,Master's,Single,Full-Time,Mumbai,2020-01-31,6.07,Operations,Corporate,Unknown,1113058.0,8-12L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,5-10yr,0.32
+EMP0030,Rohan Sinha,Female,30-35,PhD,Single,Full-Time,Bangalore,2022-12-16,3.19,Engineering,Technology,Unknown,827381.0,8-12L,0.0,1.0,3.0,5.0,5.0,5.0,5.0,50.0,0,0,0,NA,NA,0,0,0,2-5yr,0.32
+EMP100,Unknown,Male,56+,High School,Single,Full-Time,Bangalore,2026-02-11,0.0,Unknown,Unknown,Unknown,500000.0,Mid Level,0.0,1.0,3.0,7.0,7.0,7.0,7.0,70.0,0,0,1,Voluntary,Better Opportunity,1,0,0,< 1yr,0.24
+EMP101,Unknown,Male,18-25,High School,Single,Full-Time,Bangalore,2025-02-01,1.06,Customer Support,Business,Support role,500000.0,Mid Level,0.5,50.0,2.0,5.0,5.0,5.0,4.0,47.5,1,1,0,NA,NA,0,0,0,1-2yr,0.69
+EMP102,Unknown,Female,26-35,PhD,Single,Contract,Bangalore,2016-02-11,10.04,Marketing,Business,Marketing role,660000.0,Senior Level,1.0,1.0,3.5,9.0,9.0,9.0,9.0,90.0,0,0,0,NA,NA,0,0,0,10+yr,0.13
+EMP104,Unknown,Male,56+,High School,Single,Full-Time,Bangalore,2026-02-11,0.04,Engineering,Technology,Software Engineer,900000.0,Senior Level,0.0,1.0,3.0,7.0,7.0,7.0,7.0,70.0,0,0,0,NA,NA,0,0,0,< 1yr,0.24
+EMP105,Unknown,Other,26-35,Master,Widowed,Full-Time,Mumbai,2021-04-12,4.87,Operations,Corporate,Senior Operation manager,5000000.0,Executive,0.0,1.0,4.5,9.0,9.0,10.0,9.0,92.5,0,0,0,NA,NA,0,0,1,2-5yr,0.06
+Emp106,Unknown,Male,56+,High School,Single,Full-Time,Bangalore,2026-02-11,0.0,Unknown,Unknown,Unknown,1000000.0,Senior Level,0.5,1.0,4.0,8.0,8.0,8.0,9.0,82.5,0,0,1,Voluntary,Relocation,1,1,0,< 1yr,0.13
+EMP107,Unknown,Male,56+,High School,Single,Full-Time,Bangalore,2026-02-16,-0.02,Unknown,Unknown,Unknown,740000.0,Senior Level,0.5,1.0,3.5,9.0,9.0,8.0,9.0,87.5,1,1,1,Voluntary,Health Issues,1,0,0,< 1yr,0.44
